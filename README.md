@@ -1,8 +1,10 @@
-# Jenkins Basic CI/CD - Portfolio Site
+<img src="./.github/signal.svg" width="100%" alt="Jenkins CI/CD — Flask  /  Docker  /  Jenkins" />
+
+# Jenkins CI/CD for a Flask Portfolio
 
 ## Project Overview
 
-This project demonstrates a **basic CI/CD pipeline** using **Jenkins** and **Docker**. The application is a simple Flask-based portfolio website that is automatically built and deployed through Jenkins whenever code changes are pushed to GitHub.
+A push to GitHub triggers Jenkins to build and deploy a Flask portfolio site with Docker.
 
 ## Project Structure
 
@@ -210,3 +212,7 @@ https://github.com/MRG-Hazmatz/jenkins-basic-ci/blob/97618f12482e2a2282b064d5fd2
 ## Author
 
 Created as part of DevOps/CI-CD training for Jenkins and Docker integration.
+
+---
+
+<sub>[MRG-Hazmatz](https://github.com/MRG-Hazmatz) &nbsp; / &nbsp; [GRC ISO Auditor](https://github.com/MRG-Hazmatz/grc-auditor) &nbsp; · &nbsp; [DPlearn](https://github.com/MRG-Hazmatz/dplearn) &nbsp; · &nbsp; [CC Simulator](https://github.com/MRG-Hazmatz/isc2-cc-exam-simulator)</sub>
